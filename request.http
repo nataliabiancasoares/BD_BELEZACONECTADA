@@ -1,0 +1,27 @@
+GET http://localhost:3000/avaliacoes
+
+###
+
+POST http://localhost:3000/avaliacoes
+Content-Type: application/json
+
+{
+  "nome": "Natalia",
+  "nota": 5,
+  "comentario": "Excelente"
+}
+
+###
+
+PUT http://localhost:3000/avaliacoes/1
+Content-Type: application/json
+
+{
+  "nome": "Natalia",
+  "nota": 4,
+  "comentario": "Atualizado"
+}
+
+###
+
+DELETE http://localhost:3000/avaliacoes/1
